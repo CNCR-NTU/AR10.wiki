@@ -12,7 +12,7 @@ In this part, we assume that you are using an AR10 hand fully build and that you
      - If you have more, disconnect the hand and check, then reconnect to see the two new files that should appear. Remember the number on the **first one** that appears when connecting the hand.
 
 * Go into **AR10/ar10/src** and open **ros_ar10_class.py**.
-* In the **__init__** function of the class, check if the file is opening the right */dev/ttyACMx** file. "x" should be the number we told you to note. Change it if it is not the case.
+* In the **__init__** function of the class, check if the file is opening the right */dev/ttyACMx* file. "x" should be the number we told you to note. Change it if it is not the case.
 
 And there you are, the package should be working. If you want to be extra sure, you can set all the Python scripts to executable : 
 * cd ~/<your_workstation>/src/AR10
