@@ -10,4 +10,4 @@ We also added a documentation folder made with Doxygen in the **ar10** Ros packa
 * Quentin Olivier (initial maintainer) : quentin.olivier1996@gmail.com
 * Pedro Machado : pedro.machado@ntu.ac.uk
 * Sabrina Frohn : sabrina.sabrina@ntu.ac.uk
-* Hannes Thielke : hannes.thielk@ntu.ac.uk
+* Hannes Thielke : hannes.thielke@ntu.ac.uk
